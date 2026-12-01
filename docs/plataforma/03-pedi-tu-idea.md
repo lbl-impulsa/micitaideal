@@ -20,13 +20,30 @@ Una sección donde la persona **pide algo hecho para su caso**, en vez de buscar
 
 ## Por qué canal (sin formularios)
 
-La regla de `CLAUDE.md` impide formularios que guarden datos sin política de privacidad. Por eso la web **no guarda nada**: arma un mensaje y lo abre en la app de la persona.
+La regla de `CLAUDE.md` impide formularios que guarden datos sin política de privacidad. Por eso la web **no guarda nada**: arma un mensaje y lleva a la persona a Instagram.
+
+**Decisión de Lucas (1/12/2026): el contacto de la marca es Instagram.** Todo lo que diga "escribinos" en la web redirige a @micitaideal.
 
 | Canal | Cómo funciona | Qué necesitamos |
 | --- | --- | --- |
-| **WhatsApp** (principal) | Botón `https://wa.me/<número>?text=<mensaje armado>` | Número de WhatsApp Business de la marca (**decide Lucas**) |
-| **Instagram DM** | Botón `https://ig.me/m/micitaideal` + texto para copiar | Nada; la cuenta ya existe |
-| **Email** (opcional) | Enlace `mailto:` con asunto y cuerpo armados | Email de la marca (**decide Lucas**) |
+| **Instagram DM** (único canal de la web) | Botón "Copiar mensaje y abrir Instagram": copia el texto armado y abre `https://ig.me/m/micitaideal` | Nada; la cuenta ya existe |
+| **Mail** (lo usa el bot, no la web) | El bot de Instagram ofrece seguir por mail cuando el pedido es largo o lleva archivos | Email de la marca (**decide Lucas**) |
+
+## Bot de Instagram y mail
+
+Objetivo: que **todo se pueda contestar desde ahí**, con respuestas automáticas para lo frecuente y una persona de LBL Impulsa para lo personal.
+
+| Parte | Qué hace | Quién lo arma |
+| --- | --- | --- |
+| Palabras clave | CITA → mini guía · PLAN → planificador · AMIGOS → plan amigos · CARTA → Escribí tu carta · LIBROS → Biblioteca · PEDIDO → menú de pedidos | `automatizador` |
+| Menú de pedidos | Mismas preguntas que la web (qué, con quién, cuándo, presupuesto) con botones rápidos | `automatizador` + `creador-ugc` |
+| Respuestas | Banco de respuestas con la voz de la marca, incluida la derivación ante señales de alarma | `community-manager` + `cerebro` |
+| Paso a persona | Si el pedido es acompañamiento, propuesta o algo delicado, el bot avisa "te responde una persona" y deja la conversación marcada | `automatizador` |
+| Mail | Solo con permiso explícito ("¿querés que te lo mandemos por mail?"); envía el plan o la carta y nada más | `automatizador` |
+
+Herramientas a evaluar (decide Lucas): ManyChat (ya está en el embudo CITA de `docs/marca.md`), las respuestas automáticas propias de Meta Business Suite, o un bot propio más adelante en la app.
+
+**Antes de activar el bot**: guardar emails o conversaciones es tratar datos personales, así que primero va la **política de privacidad** publicada y el consentimiento explícito para el mail (regla de `CLAUDE.md`). El bot respeta las reglas de mensajería de Meta (responde a quien escribió, no manda mensajes en frío).
 
 ### Cómo se arma el mensaje
 
@@ -36,17 +53,17 @@ La persona elige con botones (no se guarda nada, solo se usa para armar el texto
 2. ¿Con quién? (alguien que me gusta, mi pareja, mi amistad)
 3. ¿Para cuándo? (este finde, este mes, fecha especial)
 4. Presupuesto: bajo, medio o alto
-5. Contanos en una línea (campo de texto que **no se envía a ningún servidor**: va directo al mensaje de WhatsApp)
+5. Contanos en una línea (campo de texto que **no se envía a ningún servidor**: va directo al mensaje que se copia)
 
 Mensaje de ejemplo:
 
 > Hola Mi Cita Ideal 👋 Quiero pedir: **un plan completo**. Es para: **mi pareja**. Para: **una fecha especial**. Presupuesto: **medio**. Les cuento: cumplimos 5 años y queremos escaparnos 2 días.
 
-Aviso debajo del botón: "Al tocar, se abre tu WhatsApp con el mensaje listo. Nosotros no guardamos nada desde esta página. Si nos escribís, tu mensaje queda en WhatsApp y lo usamos solo para responderte."
+Aviso debajo del botón: "Copiamos tu mensaje y abrimos nuestro Instagram: pegalo en el chat. Desde esta página no guardamos nada. Lo que nos escribas por Instagram lo usamos solo para responderte."
 
 ## Respuestas y tiempos
 
-- Banco de respuestas rápidas para WhatsApp e Instagram (lo arma `community-manager` con `creador-ugc`).
+- Banco de respuestas del bot de Instagram y mail (lo arma `community-manager` con `creador-ugc`).
 - Tiempo de respuesta prometido: **decide Lucas** (propuesta: "te respondemos en 48 h hábiles").
 - Cada pedido resuelto que sirva para más gente se convierte en **ficha nueva** (sin datos de la persona) y vuelve al circuito de `editor-calidad`.
 

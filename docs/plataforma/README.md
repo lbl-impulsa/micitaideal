@@ -17,7 +17,8 @@ Mi Cita Ideal deja de ser solo "una web de ideas de citas" y pasa a ser **el lug
 | [05-planificador.md](05-planificador.md) | Planificador de la cita: pasos, destinos, enlaces a Airbnb, Booking, Despegar, Maps, cines y entradas |
 | [06-lineas-de-marca.md](06-lineas-de-marca.md) | Cómo se reparte todo en Café de por medio, Planes de viaje, Sí, acepto, La Entrada y Cartas con sello |
 | [07-hoja-de-ruta.md](07-hoja-de-ruta.md) | Fases, qué hace cada agente y qué tiene que decidir Lucas |
-| [08-repositorio.md](08-repositorio.md) | Repositorio de GitHub: qué hay hoy y la propuesta para la app |
+| [08-repositorio.md](08-repositorio.md) | Repositorio de GitHub: todo en `micitaideal`, la app en `app/` |
+| [09-plan-amigos.md](09-plan-amigos.md) | Plan amigos: citas ideales con amigos, reconectar y hacer amigos nuevos |
 
 Carpeta para los libros: [`contenido/biblioteca/`](../../contenido/biblioteca/README.md).
 
@@ -35,8 +36,8 @@ Agentes nuevos: `planificador-citas` y `curador-biblioteca` (en `.claude/agents/
 
 Lista completa y ordenada por urgencia en [07-hoja-de-ruta.md](07-hoja-de-ruta.md#decisiones-pendientes-para-lucas). Las cinco primeras:
 
-1. **"Verve"**: ¿a qué app te referías? Sospechamos **Vrbo** (alquileres temporarios, de la familia de Expedia, se pronuncia parecido). ¿Es esa u otra?
+1. ~~**"Verve"**~~ → **Decidido: es Vrbo.**
 2. ~~**Repositorio de la app**~~ → **Decidido: todo en `lbl-impulsa/micitaideal`**, la app en `app/` (ver [08](08-repositorio.md)).
-3. **Canales de "Pedí tu idea"**: ¿qué número de WhatsApp y qué email usamos? ¿El pedido es gratis, pago o depende del tipo?
+3. ~~**Canal de "Pedí tu idea"**~~ → **Decidido: Instagram**, con bot de Instagram y de mail. Pendiente: herramienta del bot, email de la marca y si el pedido es gratis o pago.
 4. **Amistad**: ¿sumamos una etapa `amistad` a las fichas (cambia el esquema) o la amistad entra solo en la web y la app con ideas adaptadas?
-5. **Nuevo título de la portada**: elegir entre las opciones de [01-posicionamiento.md](01-posicionamiento.md).
+5. **Eslogan, bajada y título de portada**: elegir entre las opciones de [01-posicionamiento.md](01-posicionamiento.md).

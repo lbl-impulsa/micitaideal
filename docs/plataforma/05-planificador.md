@@ -15,7 +15,7 @@ En la web: **todo se guarda solo en el dispositivo** (almacenamiento local, como
 | 3 | **¿Dónde?** En mi ciudad · Dentro de Argentina · Fuera de Argentina + destino (lista o texto libre) | Sugerencias de destinos por estilo |
 | 4 | **¿Cuándo y cuánto?** Fechas, cantidad de personas, presupuesto bajo · medio · alto | Se usan para armar los enlaces de búsqueda |
 | 5 | **¿Qué van a hacer?** Ideas desde el generador (fichas aprobadas) filtradas por destino y gustos | 3 a 5 actividades con plan B |
-| 6 | **¿Dónde duermen?** (solo escapada o viaje) | Botones a Airbnb, Booking, Despegar y la app de "Verve" (a confirmar) con destino y fechas ya cargados |
+| 6 | **¿Dónde duermen?** (solo escapada o viaje) | Botones a Airbnb, Booking, Despegar y Vrbo con destino y fechas ya cargados |
 | 7 | **¿Cómo llegan y qué entradas?** | Botones a Google Maps (cómo llegar), vuelos y micros, cines, teatro y recitales |
 | 8 | **Listo el plan** | Resumen con checklist, seguridad, qué llevar, frase para invitar y carta para el viaje. Compartir por WhatsApp, imprimir o guardar en el dispositivo |
 
@@ -31,7 +31,7 @@ Todos se abren en pestaña nueva, con los parámetros que eligió la persona (de
 | Hospedaje | Airbnb | `https://www.airbnb.com.ar/s/<destino>/homes?checkin=<AAAA-MM-DD>&checkout=<AAAA-MM-DD>&adults=<n>` |
 | Hospedaje | Booking | `https://www.booking.com/searchresults.es.html?ss=<destino>&checkin=<AAAA-MM-DD>&checkout=<AAAA-MM-DD>&group_adults=<n>` |
 | Hospedaje, vuelos, paquetes | Despegar | Página de inicio del país (`despegar.com.ar`); su búsqueda profunda usa códigos internos, se evalúa después |
-| Alquiler temporario | **"Verve"** → ¿Vrbo? | A confirmar con Lucas. Si es Vrbo: `https://www.vrbo.com/search?destination=<destino>&startDate=…&endDate=…&adults=<n>` |
+| Alquiler temporario | Vrbo (confirmado por Lucas; en el dictado decía "Verve") | `https://www.vrbo.com/search?destination=<destino>&startDate=…&endDate=…&adults=<n>` |
 | Cines | Google Maps | `query=cines cerca de <destino>`; cadenas puntuales a decidir |
 | Teatro, recitales, shows | Ticketeras del país | Candidatas para Argentina a validar: las ticketeras principales de cada ciudad. Mientras tanto, búsqueda en Maps "teatros en <destino>" |
 | Restaurantes y cafés | Google Maps | `query=cafés románticos en <destino>` |
