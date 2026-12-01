@@ -36,7 +36,7 @@ Agentes nuevos: `planificador-citas` y `curador-biblioteca` (en `.claude/agents/
 Lista completa y ordenada por urgencia en [07-hoja-de-ruta.md](07-hoja-de-ruta.md#decisiones-pendientes-para-lucas). Las cinco primeras:
 
 1. **"Verve"**: ¿a qué app te referías? Sospechamos **Vrbo** (alquileres temporarios, de la familia de Expedia, se pronuncia parecido). ¿Es esa u otra?
-2. **Repositorio de la app**: ¿seguimos todo en `lbl-impulsa/micitaideal` o creamos uno aparte y privado para la app (por ejemplo `lbl-impulsa/micitaideal-app`)?
+2. ~~**Repositorio de la app**~~ → **Decidido: todo en `lbl-impulsa/micitaideal`**, la app en `app/` (ver [08](08-repositorio.md)).
 3. **Canales de "Pedí tu idea"**: ¿qué número de WhatsApp y qué email usamos? ¿El pedido es gratis, pago o depende del tipo?
 4. **Amistad**: ¿sumamos una etapa `amistad` a las fichas (cambia el esquema) o la amistad entra solo en la web y la app con ideas adaptadas?
 5. **Nuevo título de la portada**: elegir entre las opciones de [01-posicionamiento.md](01-posicionamiento.md).

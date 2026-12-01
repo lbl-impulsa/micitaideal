@@ -38,7 +38,7 @@ Se suma a la hoja de ruta de `docs/marca.md` (hoy estamos en la **fase 2 · Prim
 ### Ahora (para arrancar P1)
 
 1. **"Verve"**: ¿a qué app te referías? ¿Vrbo (alquileres temporarios) u otra?
-2. **Repositorio de la app**: ¿todo en `lbl-impulsa/micitaideal` o uno nuevo y privado para la app? Ver [08](08-repositorio.md).
+2. ~~**Repositorio de la app**~~ → **Decidido (1/12/2026): todo en `lbl-impulsa/micitaideal`**, la app en `app/`. Ver [08](08-repositorio.md).
 3. **WhatsApp y email de la marca** para "Pedí tu idea".
 4. **Título y bajada de portada**: opción A, B o C de [01](01-posicionamiento.md).
 5. **Amistad**: ¿nueva etapa `amistad` en el esquema de fichas o solo filtro en web y app? ¿Sexta línea de marca o no?

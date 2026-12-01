@@ -16,7 +16,13 @@ Este plan y la carpeta de la Biblioteca quedan en este repositorio: es el punto 
 | B · Todo en `micitaideal` | `app/` dentro del mismo repositorio, otro proyecto de Vercel con Root Directory `app` | Un solo lugar | El código de la app queda público mientras el repositorio sea público |
 | C · Pasar `micitaideal` a privado | Un solo repositorio privado | Un solo lugar y todo privado | Hay que confirmar que Vercel sigue publicando sin cambios (con la cuenta actual debería) |
 
-**Decide Lucas.** Si elige A, se crea privado con la cuenta `lbl-impulsa`.
+**Decisión de Lucas (1/12/2026): opción B, todo en `lbl-impulsa/micitaideal`.**
+
+Cómo queda:
+
+- La app vive en `app/` dentro de este repositorio. Cuando se construya, tendrá **otro proyecto de Vercel** con Root Directory = `app`; el proyecto `micitaideal` sigue publicando solo `web/`.
+- Como el repositorio es público, el código de la app también lo es. Por eso: **claves y secretos solo en `.env`** (nunca en el repositorio; la plantilla va en `.env.example`), y nada de datos de personas en ejemplos ni pruebas.
+- Si más adelante hace falta esconder el código, se puede pasar el repositorio a privado (opción C) sin mover nada.
 
 ## Libros y archivos pesados
 
