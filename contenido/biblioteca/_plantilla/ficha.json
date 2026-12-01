@@ -1,0 +1,20 @@
+{
+  "id": "tema-del-libro-001",
+  "titulo": "",
+  "autor": "",
+  "anio": 2026,
+  "resumen": "",
+  "para_quien": ["todos"],
+  "temas": ["comunicacion"],
+  "linea": "general",
+  "paginas": 1,
+  "idioma": "es",
+  "formatos": ["pdf"],
+  "derechos": {
+    "tipo": "propio",
+    "detalle": "Libro propio de Mi Cita Ideal / LBL Impulsa",
+    "uso_comercial": true
+  },
+  "estado": "borrador",
+  "notas_internas": ""
+}
