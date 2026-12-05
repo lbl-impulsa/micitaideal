@@ -11,7 +11,9 @@ Página estática: no necesita servidor, base de datos ni build. Se sube tal cua
 | `app.js` | La interacción: generador, entradas, pasaporte, tragamonedas, frases |
 | `carta.js` | La sección "Escribí tu carta": tipos de carta, preguntas, frases para arrancar, vista previa con el sello, imagen, copiar, WhatsApp e imprimir. El borrador queda solo en el dispositivo |
 | `marca/` | Logo de la barra, ícono, línea Cartas con sello y sello de firma (copias de `docs/identidad/logo/`) |
-| `apple-touch-icon.png` | Ícono al guardar la página en la pantalla del celular |
+| `apple-touch-icon.png` | Ícono al guardar la página en la pantalla del celular (iPhone) |
+| `manifest.webmanifest`, `icon-192.png`, `icon-512.png` | Hacen que la página se instale como app (nombre, colores, ícono, pantalla completa) |
+| `sw.js` | Modo sin conexión: usa primero la red y, sin señal, la copia guardada. Si agregás una imagen nueva al inicio, sumala a `BASE` |
 | `404.html` | Página de error ("Esta página te dejó plantado") |
 | `favicon.svg` | Ícono de la pestaña |
 | `og.png` | Imagen que aparece al compartir el link en WhatsApp o redes |
